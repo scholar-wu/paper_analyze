@@ -1,0 +1,32 @@
+database:
+  sqlite_path: "data/db/papers.db"
+
+storage:
+  raw_dir: "data/raw"
+  normalized_dir: "data/normalized"
+  embeddings_dir: "data/embeddings"
+
+embedding:
+  model_name: "BAAI/bge-large-en-v1.5"
+  batch_size: 64
+  device: "cpu"  # 改为 "cuda" 或 "mps" 以使用 GPU
+
+clustering:
+  umap:
+    n_components: 2
+    n_neighbors: 15
+    min_dist: 0.1
+    metric: "cosine"
+  hdbscan:
+    min_cluster_size: 10
+    min_samples: 5
+    metric: "euclidean"
+  bertopic:
+    top_n_words: 10
+    nr_topics: "auto"
+
+collection:
+  request_delay: 1.0       # 请求间隔（秒）
+  max_retries: 3
+  timeout: 30
+  user_agent: "PaperAnalyzeBot/1.0 (research purposes)"

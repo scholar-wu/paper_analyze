@@ -1,0 +1,51 @@
+conferences:
+  CVPR:
+    full_name: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+    adapters:
+      - name: cvpr
+        priority: 1
+        base_url: "https://cvpr.thecvf.com/Conferences/{year}/AcceptedPapers"
+      - name: cvf_openaccess
+        priority: 2
+        base_url: "https://openaccess.thecvf.com/CVPR{year}"
+      - name: openreview
+        priority: 3
+        venue_id: "thecvf.com/CVPR/{year}/Conference"
+      - name: arxiv
+        priority: 4
+    years: [2023, 2024, 2025]
+    category_map:
+      oral: oral
+      spotlight: spotlight
+      highlight: highlight
+      poster: poster
+      "award candidate": highlight
+
+  ICCV:
+    full_name: "IEEE/CVF International Conference on Computer Vision"
+    adapters:
+      - name: cvf_openaccess
+        priority: 1
+        base_url: "https://openaccess.thecvf.com/ICCV{year}"
+      - name: openreview
+        priority: 2
+        venue_id: "thecvf.com/ICCV/{year}/Conference"
+      - name: arxiv
+        priority: 3
+    years: [2021, 2023]
+    category_map:
+      oral: oral
+      poster: poster
+
+  ECCV:
+    full_name: "European Conference on Computer Vision"
+    adapters:
+      - name: openreview
+        priority: 1
+        venue_id: "ECCV.cc/{year}/Conference"
+      - name: arxiv
+        priority: 2
+    years: [2022, 2024]
+    category_map:
+      oral: oral
+      poster: poster

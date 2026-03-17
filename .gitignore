@@ -1,0 +1,13 @@
+data/raw/
+data/normalized/
+data/embeddings/
+data/db/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/

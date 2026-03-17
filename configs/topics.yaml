@@ -1,0 +1,74 @@
+topic_rules:
+  multimodal:
+    - "vision-language"
+    - "multimodal"
+    - "VLM"
+    - "MLLM"
+    - "vision language model"
+    - "large language model"
+    - "LLM"
+    - "CLIP"
+
+  generation:
+    - "diffusion"
+    - "generative"
+    - "text-to-image"
+    - "image generation"
+    - "GAN"
+    - "flow matching"
+    - "score-based"
+
+  3d_vision:
+    - "3D"
+    - "gaussian splatting"
+    - "3DGS"
+    - "NeRF"
+    - "neural radiance field"
+    - "point cloud"
+    - "depth estimation"
+    - "stereo"
+
+  video:
+    - "video"
+    - "temporal"
+    - "optical flow"
+    - "action recognition"
+    - "video understanding"
+
+  detection_tracking:
+    - "detection"
+    - "tracking"
+    - "object detection"
+    - "DETR"
+    - "YOLO"
+    - "instance segmentation"
+
+  autonomous_driving:
+    - "autonomous driving"
+    - "self-driving"
+    - "LiDAR"
+    - "BEV"
+    - "bird's-eye view"
+
+  medical:
+    - "medical"
+    - "pathology"
+    - "radiology"
+    - "CT"
+    - "MRI"
+    - "clinical"
+
+  robustness:
+    - "robustness"
+    - "out-of-distribution"
+    - "OOD"
+    - "adversarial"
+    - "safety"
+    - "fairness"
+
+  embodied_ai:
+    - "embodied"
+    - "robot"
+    - "manipulation"
+    - "navigation"
+    - "reinforcement learning"
